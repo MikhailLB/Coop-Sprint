@@ -1,0 +1,47 @@
+name: coopsprintgame
+description: "Coop Sprint - a casual arcade runner game."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  webview_flutter: ^4.10.0
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/Icon.png
+    - assets/Game_Name.webp
+    - assets/Horizontal_Loading_Screen.webp
+    - assets/Horizontal_Notifications_Screen.webp
+    - assets/Vertical_Loading_Screen.webp
+    - assets/Vertical_Notifications_Screen.webp
+    - assets/bg1_asset.webp
+    - assets/bg2_asset.webp
+    - assets/bg3_asset.webp
+    - assets/chicken1_asset.webp
+    - assets/chicken2_asset.webp
+    - assets/chicken3_asset.webp
+    - assets/coin_asset.webp
+    - assets/cozy_wooden_chicken_coop_asset.webp
+    - assets/egg_asset.webp
+    - assets/egg_gold_asset.webp
+    - assets/farmer1_asset.webp
+    - assets/farmer2_asset.webp
+    - assets/hay_bale_asset.webp
+    - assets/short_section_of_rustic_wooden_asset.webp
